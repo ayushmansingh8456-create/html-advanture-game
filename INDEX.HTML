@@ -3,9 +3,143 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>FitTrack - Personal Fitness Portal</title>
 </head>
 <body>
-ayushman singh
+
+    
+    <header>
+        <h1> FitTrack Portal</h1>
+        <p>Track your workouts, log your meals, and crush your daily fitness goals.</p>
+    </header>
+
+
+    <nav>
+        <a href="#dashboard">Dashboard</a> | 
+        <a href="#schedule">Workout Schedule</a> | 
+        <a href="#log-workout">Log Activity</a> | 
+        <a href="#tips">Fitness Tips</a>
+    </nav>
+
+  
+    <main>
+              <!-- Section 1: Dashboard and Schedule -->
+        <section id="schedule">
+            <h2> Weekly Workout Schedule</h2>
+            <p>Consistency is key! Here is your current active training split:</p>
+            
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Target Muscle Group</th>
+                        <th>Key Exercise</th>
+                        <th>Duration</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Monday</strong></td>
+                        <td>Chest & Triceps</td>
+                        <td>Bench Press</td>
+                        <td>45 Mins</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Wednesday</strong></td>
+                        <td>Back & Biceps</td>
+                        <td>Pull-ups</td>
+                        <td>50 Mins</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Friday</strong></td>
+                        <td>Legs & Core</td>
+                        <td>Squats</td>
+                        <td>60 Mins</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <hr>
+     
+        <section id="log-workout">
+            <h2>Log Your Daily Activity</h2>
+            <p>Fill out the form below to save today's progress to your records.</p>
+            
+            <form action="#" method="POST">
+            
+                <p>
+                    <label for="workout-name">Exercise Name:</label><br>
+                    <input type="text" id="workout-name" name="workout_name" placeholder="e.g., Running, Pushups" required>
+                </p>
+
+            
+                <p>
+                    <label for="duration">Duration (minutes):</label><br>
+                    <input type="number" id="duration" name="duration_mins" min="1" max="300" required>
+                </p>
+
+                
+                <p>
+                    <label for="intensity">Workout Intensity:</label><br>
+                    <select id="intensity" name="intensity_level">
+                        <option value="low">Low (Easy recovery stretch)</option>
+                        <option value="medium" selected>Medium (Steady cardio/weights)</option>
+                        <option value="high">High (Intense HIIT or heavy lifting)</option>
+                    </select>
+                </p>
+
+                <fieldset>
+                    <legend>Did you complete your daily stretching routine?</legend>
+                    <input type="radio" id="stretch-yes" name="stretched" value="yes">
+                    <label for="stretch-yes">Yes, I stretched</label><br>
+                    <input type="radio" id="stretch-no" name="stretched" value="no" checked>
+                    <label for="stretch-no">No, I skipped it</label>
+                </fieldset>
+
+              
+                <p>
+                    <button type="submit">Submit Activity Log</button>
+                </p>
+            </form>
+        </section>
+        <hr>
+   
+        <section id="tips">
+            <h2> Pro Fitness Tips & Routines</h2>
+            <p>Last Updated: <time datetime="2026-08-26">August 26, 2026</time></p>
+            
+            <h3>Top 3 Habits for Success</h3>
+            <ol>
+                <li>Drink at least 3 litres of water daily.</li>
+                <li>Prioritize 8 hours of sleep for muscle recovery.</li>
+                <li>Keep track of your training logs consistently.</li>
+            </ol>
+
+           
+            <h3>Interactive Routine Guides</h3>
+            <details>
+                <summary> Click to view: 5-Minute Warm-up Routine</summary>
+                <ul>
+                    <li>1 minute of jumping jacks</li>
+                    <li>1 minute of arm circles</li>
+                    <li>2 minutes of bodyweight squats</li>
+                    <li>1 minute of dynamic leg swings</li>
+                </ul>
+            </details>
+            
+            <br>
+            <details>
+                <summary> Click to view: Post-Workout Meal Ideas</summary>
+                <p>Always combine lean protein with complex carbohydrates. Good examples include <code>Grilled Chicken with Brown Rice</code> or a <code>Banana Protein Smoothie</code>.</p>
+            </details>
+        </section>
+
+    </main>
+
+  
+    <footer>
+        <p>MADE BY AYUSHMAN SINGH CSE(PRE FIRST YEAR STUDENT).</p>
+    </footer>
+
 </body>
 </html>
